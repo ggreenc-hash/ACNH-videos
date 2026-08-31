@@ -1,0 +1,20 @@
+name: new-horizons
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
+  - ipykernel
+  - seaborn
+  - scipy
+  - pillow
+  - opencv
+  - scikit-image
+  - pip
+  - pip:
+      - plotly
